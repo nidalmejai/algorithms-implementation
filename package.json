@@ -1,0 +1,54 @@
+{
+  "name": "dsa-in-action",
+  "version": "1.0.0",
+  "description": "Real-world DSA implementations in TypeScript/JavaScript and Python",
+  "scripts": {
+    "dev": "ts-node -r tsconfig-paths/register src/typescript/index.ts",
+    "prepare": "husky",
+    "lint": "eslint src/typescript/",
+    "lint:fix": "eslint typescript/ --fix",
+    "format": "prettier --write \"typescript/**/*.{ts,js,json,md}\"",
+    "type-check": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "lint-staged": {
+    "typescript/**/*.{js,jsx,ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "typescript/**/*.{json,md}": [
+      "prettier --write"
+    ],
+    "python/**/*.py": [
+      "black",
+      "ruff check --fix"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.1.0",
+    "@commitlint/config-conventional": "^21.1.0",
+    "@typescript-eslint/eslint-plugin": "^8.62.0",
+    "@typescript-eslint/parser": "^8.62.0",
+    "eslint": "^10.5.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.6",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.8",
+    "prettier": "^3.8.4",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "6.0.3",
+    "@tsconfig/node20": "^20.1.10"
+  },
+  "keywords": [
+    "dsa",
+    "algorithms",
+    "data-structures",
+    "typescript",
+    "javascript",
+    "python",
+    "real-world"
+  ],
+  "author": "Nidal mejai <nidal.mejai@outlook.com>",
+  "license": "MIT"
+}
